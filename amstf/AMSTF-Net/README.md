@@ -1,5 +1,5 @@
 # AMSTF-Net
-
+WEB PAGE LINK:-https://amstf-net-acgw5r4mqwgj3cndcvxjrk.streamlit.app/
 **Adaptive Multimodal Spatio-Temporal Fusion for Parkinson's Early Detection**
 
 AMSTF-Net is an AI/ML healthcare research prototype that estimates Parkinson's disease risk by combining three complementary inputs:
